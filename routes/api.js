@@ -7,7 +7,9 @@ const {
   getSuraDetails,
   getScraper,
   getRoots,
+  getMaqayis,
 } = require("../controllers/QuranController");
+const { getStatus, postQuestion } = require("../controllers/assistantController");
 //
 router.get("/api/quran-model", getQuranModel);
 router.get("/api/quran-index", getQuranIndex);
@@ -15,5 +17,8 @@ router.get("/api/with-tashkeel", getWithTashkeel);
 router.get("/api/view/sura-details/:fileName", getSuraDetails);
 router.get(`/api/scrape/:word`, getScraper);
 router.get("/api/roots", getRoots);
+router.get("/api/maqayis/:root", getMaqayis);
+router.get("/api/assistant", getStatus);
+router.post("/api/assistant", postQuestion);
 
 module.exports = router;
