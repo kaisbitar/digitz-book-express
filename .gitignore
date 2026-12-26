@@ -1,6 +1,10 @@
 # Ignore environment variables
 .env
 
+# Accounts (password hashes), made with: npm run user
+users.json
+users.json.new
+
 # Ignore deployment scripts
 deploy.sh
 
@@ -21,3 +25,5 @@ Thumbs.db
 # Ignore IDE specific files
 .vscode/
 .idea/
+# Answers of the test questions
+test-answers.md
